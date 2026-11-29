@@ -625,7 +625,7 @@ export const RoomCanvas: React.FC = () => {
               <button
                 type="button"
                 onClick={() => compareFileInputRef.current?.click()}
-                className="min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 px-2 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-[10px] font-semibold flex items-center gap-1 transition"
+                className="min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] px-2 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-[10px] font-semibold flex items-center gap-1 transition"
                 title="Chọn ảnh khác từ máy để đối chiếu"
               >
                 <Upload className="h-3 w-3 text-teal-400" />
@@ -635,7 +635,7 @@ export const RoomCanvas: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setManualCompareImage(null)}
-                  className="min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 px-2 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-teal-300 text-[10px] font-semibold transition"
+                  className="min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] px-2 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-teal-300 text-[10px] font-semibold transition"
                 >
                   Ảnh gốc
                 </button>
@@ -643,7 +643,7 @@ export const RoomCanvas: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setShowSourceCompare(false)}
-                className="min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 p-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white transition"
+                className="min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] p-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white transition"
                 aria-label="Đóng đối chiếu ảnh"
               >
                 <X className="h-3.5 w-3.5" />
@@ -669,7 +669,7 @@ export const RoomCanvas: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => compareFileInputRef.current?.click()}
-                  className="min-h-11 sm:min-h-0 px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-500 text-white text-[11px] font-bold flex items-center gap-1.5 transition"
+                  className="min-h-11 sm:min-h-[auto] px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-500 text-white text-[11px] font-bold flex items-center gap-1.5 transition"
                 >
                   <Upload className="h-3.5 w-3.5" />
                   <span>Chọn ảnh từ máy</span>
@@ -678,7 +678,7 @@ export const RoomCanvas: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => setManualCompareImage(referenceSample)}
-                    className="min-h-11 sm:min-h-0 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-teal-300 border border-slate-700 text-[11px] font-semibold transition"
+                    className="min-h-11 sm:min-h-[auto] px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-teal-300 border border-slate-700 text-[11px] font-semibold transition"
                   >
                     Xem ảnh mẫu tham chiếu
                   </button>
@@ -1021,7 +1021,7 @@ export const RoomCanvas: React.FC = () => {
                     e.stopPropagation();
                     setExpandedClusterId(isExpanded ? null : cluster.id);
                   }}
-                  className={`min-h-11 sm:min-h-0 flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-white text-[11px] font-bold shadow-xl transition-all hover:scale-105 active:scale-95 border-2 border-white ${
+                  className={`min-h-11 sm:min-h-[auto] flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-white text-[11px] font-bold shadow-xl transition-all hover:scale-105 active:scale-95 border-2 border-white ${
                     isHigh
                       ? "bg-rose-600 hover:bg-rose-700 ring-2 ring-rose-500/40"
                       : "bg-amber-600 hover:bg-amber-700 ring-2 ring-amber-500/40"
@@ -1067,7 +1067,7 @@ export const RoomCanvas: React.FC = () => {
                           focusOnLocation(item.object.position);
                           setExpandedClusterId(null);
                         }}
-                        className="min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 w-full text-left p-1.5 rounded-lg hover:bg-slate-800 transition flex items-start gap-2 group"
+                        className="min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] w-full text-left p-1.5 rounded-lg hover:bg-slate-800 transition flex items-start gap-2 group"
                       >
                         <span
                           className={`mt-0.5 px-1.5 py-0.2 rounded text-[10px] font-black text-white shrink-0 ${
@@ -1213,7 +1213,7 @@ export const RoomCanvas: React.FC = () => {
                 aria-pressed={qualityPreset === preset}
                 onClick={() => setQualityPreset(preset)}
                 title={QUALITY_PRESET_CONFIG[preset].labelVi}
-                className={`min-h-[44px] min-w-11 sm:min-h-[32px] sm:min-w-0 px-2 py-1 rounded-lg text-xs font-semibold transition whitespace-nowrap shrink-0 ${
+                className={`min-h-[44px] min-w-11 sm:min-h-[34px] sm:min-w-[auto] px-2 py-1 rounded-lg text-xs font-semibold transition ${
                   qualityPreset === preset
                     ? "bg-emerald-600 text-white font-bold shadow-sm"
                     : "bg-slate-800/80 hover:bg-slate-700 text-slate-300"
@@ -1226,8 +1226,8 @@ export const RoomCanvas: React.FC = () => {
         </div>
 
         {/* Camera Views & Actions (Top-Right) */}
-        <div className="flex flex-wrap items-center gap-1 bg-slate-900/90 backdrop-blur-md p-1 rounded-xl border border-slate-700/60 pointer-events-auto text-white shadow-lg max-w-full">
-          <span className="text-xs text-slate-300 font-medium px-1.5 hidden xl:flex items-center gap-1 whitespace-nowrap shrink-0">
+        <div className="flex items-center gap-0.5 bg-slate-900/90 backdrop-blur-md p-1 rounded-xl border border-slate-700/60 pointer-events-auto text-white shadow-lg overflow-x-auto max-w-[calc(100%-180px)] [&>*]:shrink-0">
+          <span className="text-xs text-slate-300 font-medium px-1.5 hidden md:flex items-center gap-1">
             <Camera className="h-3.5 w-3.5 text-teal-400" />
             <span>Góc nhìn:</span>
           </span>
@@ -1236,7 +1236,7 @@ export const RoomCanvas: React.FC = () => {
               focusOnLocation(null);
               setCameraPreset("ISOMETRIC");
             }}
-            className={`min-h-11 min-w-11 sm:min-h-[32px] sm:min-w-0 px-2.5 py-1 rounded-lg text-xs font-semibold transition whitespace-nowrap shrink-0 ${
+            className={`min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] px-2 py-1 rounded-lg text-xs font-semibold transition ${
               cameraPreset === "ISOMETRIC"
                 ? "bg-teal-600 text-white font-bold shadow-sm"
                 : "bg-slate-800/80 hover:bg-slate-700 text-slate-200"
@@ -1250,7 +1250,7 @@ export const RoomCanvas: React.FC = () => {
               focusOnLocation(null);
               setCameraPreset("INTERIOR");
             }}
-            className={`min-h-11 min-w-11 sm:min-h-[32px] sm:min-w-0 px-2.5 py-1 rounded-lg text-xs font-semibold transition whitespace-nowrap shrink-0 ${
+            className={`min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] px-2 py-1 rounded-lg text-xs font-semibold transition ${
               cameraPreset === "INTERIOR"
                 ? "bg-teal-600 text-white font-bold shadow-sm"
                 : "bg-slate-800/80 hover:bg-slate-700 text-slate-200"
@@ -1264,7 +1264,7 @@ export const RoomCanvas: React.FC = () => {
               focusOnLocation(null);
               setCameraPreset("TOP");
             }}
-            className={`min-h-11 min-w-11 sm:min-h-[32px] sm:min-w-0 px-2.5 py-1 rounded-lg text-xs font-semibold transition whitespace-nowrap shrink-0 ${
+            className={`min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] px-2 py-1 rounded-lg text-xs font-semibold transition ${
               cameraPreset === "TOP"
                 ? "bg-teal-600 text-white font-bold shadow-sm"
                 : "bg-slate-800/80 hover:bg-slate-700 text-slate-200"
@@ -1278,7 +1278,7 @@ export const RoomCanvas: React.FC = () => {
               focusOnLocation(null);
               setCameraPreset("WALKTHROUGH");
             }}
-            className={`min-h-11 min-w-11 sm:min-h-[32px] sm:min-w-0 px-2.5 py-1 rounded-lg text-xs font-semibold transition flex items-center justify-center gap-1 whitespace-nowrap shrink-0 ${
+            className={`min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] px-2 py-1 rounded-lg text-xs font-semibold transition flex items-center gap-1 ${
               cameraPreset === "WALKTHROUGH"
                 ? "bg-teal-600 text-white font-bold shadow-sm"
                 : "bg-slate-800/80 hover:bg-slate-700 text-slate-200"
@@ -1293,7 +1293,7 @@ export const RoomCanvas: React.FC = () => {
               focusOnLocation(null);
               setCameraPreset("SAFETY");
             }}
-            className={`min-h-11 min-w-11 sm:min-h-[32px] sm:min-w-0 px-2.5 py-1 rounded-lg text-xs font-semibold transition flex items-center justify-center gap-1 whitespace-nowrap shrink-0 ${
+            className={`min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] px-2 py-1 rounded-lg text-xs font-semibold transition flex items-center gap-1 ${
               cameraPreset === "SAFETY"
                 ? "bg-rose-600 text-white font-bold shadow-sm"
                 : "bg-slate-800/80 hover:bg-slate-700 text-slate-200"
@@ -1308,7 +1308,7 @@ export const RoomCanvas: React.FC = () => {
               focusOnLocation(null);
               setCameraPreset("COMPARISON");
             }}
-            className={`min-h-11 min-w-11 sm:min-h-[32px] sm:min-w-0 px-2.5 py-1 rounded-lg text-xs font-semibold transition flex items-center justify-center gap-1 whitespace-nowrap shrink-0 ${
+            className={`min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] px-2 py-1 rounded-lg text-xs font-semibold transition flex items-center gap-1 ${
               cameraPreset === "COMPARISON"
                 ? "bg-teal-600 text-white font-bold shadow-sm"
                 : "bg-slate-800/80 hover:bg-slate-700 text-slate-200"
@@ -1323,7 +1323,7 @@ export const RoomCanvas: React.FC = () => {
               if (cameraPreset === "WALKTHROUGH") setCameraPreset("ISOMETRIC");
               setShowWheelchair((v) => !v);
             }}
-            className={`min-h-11 min-w-11 sm:min-h-[32px] sm:min-w-0 px-2.5 py-1 rounded-lg text-xs font-semibold transition flex items-center justify-center gap-1 whitespace-nowrap shrink-0 ${
+            className={`min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] px-2 py-1 rounded-lg text-xs font-semibold transition flex items-center gap-1 ${
               showWheelchair
                 ? "bg-emerald-600 text-white font-bold shadow-sm"
                 : "bg-slate-800/80 hover:bg-slate-700 text-slate-200"
@@ -1337,7 +1337,7 @@ export const RoomCanvas: React.FC = () => {
             type="button"
             aria-pressed={showSourceCompare}
             onClick={() => setShowSourceCompare((v) => !v)}
-            className={`min-h-11 min-w-11 sm:min-h-[32px] sm:min-w-0 px-2.5 py-1 rounded-lg text-xs font-semibold transition flex items-center justify-center gap-1 whitespace-nowrap shrink-0 ${
+            className={`min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] px-2 py-1 rounded-lg text-xs font-semibold transition flex items-center gap-1 whitespace-nowrap shrink-0 ${
               showSourceCompare
                 ? "bg-amber-500 text-slate-950 font-bold shadow-sm"
                 : "bg-slate-800/80 hover:bg-slate-700 text-slate-200"
@@ -1349,7 +1349,7 @@ export const RoomCanvas: React.FC = () => {
           </button>
           <button
             onClick={handleFitRoom}
-            className="min-h-11 min-w-11 sm:min-h-[32px] sm:min-w-0 px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-200 text-xs font-semibold transition flex items-center justify-center gap-1 whitespace-nowrap shrink-0"
+            className="min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] px-2 py-1 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-200 text-xs font-semibold transition flex items-center gap-1"
             title="Tự động căn chỉnh toàn bộ phòng vào vừa khung nhìn"
           >
             <Maximize2 className="h-3 w-3 shrink-0" />
@@ -1357,7 +1357,7 @@ export const RoomCanvas: React.FC = () => {
           </button>
           <button
             onClick={handleScreenshot}
-            className="min-h-11 min-w-11 sm:min-h-[32px] sm:min-w-0 px-2.5 py-1 rounded-lg bg-sky-600/80 hover:bg-sky-600 text-white text-xs font-bold transition flex items-center justify-center gap-1 shadow-sm whitespace-nowrap shrink-0"
+            className="min-h-11 min-w-11 sm:min-h-[auto] sm:min-w-[auto] px-2 py-1 rounded-lg bg-sky-600/80 hover:bg-sky-600 text-white text-xs font-bold transition flex items-center gap-1 shadow-sm"
             title="Chụp ảnh khung nhìn 3D hiện tại (PNG)"
           >
             <Camera className="h-3 w-3 shrink-0" />
@@ -1366,73 +1366,22 @@ export const RoomCanvas: React.FC = () => {
         </div>
       </div>
 
-      {/* --- BOTTOM FLOATING STACK: D-PAD + PROVENANCE (ROW 1) ABOVE TOGGLES & LEGEND (ROW 2) --- */}
-      <div className="absolute bottom-3 left-3 right-3 flex flex-col gap-2 pointer-events-none z-20">
-        {/* Row 1: Wheelchair D-pad & WASD hint (Left) + Provenance badges B08 (Right) */}
-        <div
-          className={`flex flex-wrap items-end justify-between gap-2 pointer-events-none ${
-            showSourceCompare ? "md:pl-[45%]" : ""
-          }`}
-        >
-          {showWheelchair && cameraPreset !== "WALKTHROUGH" ? (
-            <div className="flex items-end gap-2 pointer-events-auto">
-              <div className="grid grid-cols-3 gap-1 p-1 rounded-2xl bg-slate-900/85 backdrop-blur-md border border-emerald-500/40 shadow-xl">
-                <div />
-                <button
-                  onPointerDown={() => { wheelchairPadRef.current.fwd = true; }}
-                  onPointerUp={() => { wheelchairPadRef.current.fwd = false; }}
-                  onPointerLeave={() => { wheelchairPadRef.current.fwd = false; }}
-                  className="w-11 h-11 sm:w-8 sm:h-8 rounded-lg bg-slate-800 hover:bg-emerald-600 active:bg-emerald-500 text-white text-[11px] font-bold flex items-center justify-center"
-                  title="Tiến (W / ↑)"
-                  aria-label="Xe lăn: Tiến"
-                >
-                  ▲
-                </button>
-                <div />
-                <button
-                  onPointerDown={() => { wheelchairPadRef.current.left = true; }}
-                  onPointerUp={() => { wheelchairPadRef.current.left = false; }}
-                  onPointerLeave={() => { wheelchairPadRef.current.left = false; }}
-                  className="w-11 h-11 sm:w-8 sm:h-8 rounded-lg bg-slate-800 hover:bg-emerald-600 active:bg-emerald-500 text-white text-[11px] font-bold flex items-center justify-center"
-                  title="Trái (A / ←)"
-                  aria-label="Xe lăn: Trái"
-                >
-                  ◀
-                </button>
-                <div className="w-11 h-11 sm:w-8 sm:h-8 rounded-lg bg-emerald-950/80 text-emerald-300 text-[11px] flex items-center justify-center">
-                  ♿
-                </div>
-                <button
-                  onPointerDown={() => { wheelchairPadRef.current.right = true; }}
-                  onPointerUp={() => { wheelchairPadRef.current.right = false; }}
-                  onPointerLeave={() => { wheelchairPadRef.current.right = false; }}
-                  className="w-11 h-11 sm:w-8 sm:h-8 rounded-lg bg-slate-800 hover:bg-emerald-600 active:bg-emerald-500 text-white text-[11px] font-bold flex items-center justify-center"
-                  title="Phải (D / →)"
-                  aria-label="Xe lăn: Phải"
-                >
-                  ▶
-                </button>
-                <div />
-                <button
-                  onPointerDown={() => { wheelchairPadRef.current.back = true; }}
-                  onPointerUp={() => { wheelchairPadRef.current.back = false; }}
-                  onPointerLeave={() => { wheelchairPadRef.current.back = false; }}
-                  className="w-11 h-11 sm:w-8 sm:h-8 rounded-lg bg-slate-800 hover:bg-emerald-600 active:bg-emerald-500 text-white text-[11px] font-bold flex items-center justify-center"
-                  title="Lùi (S / ↓)"
-                  aria-label="Xe lăn: Lùi"
-                >
-                  ▼
-                </button>
-                <div />
-              </div>
-              <div className="hidden lg:block px-2.5 py-1.5 rounded-xl bg-slate-900/85 backdrop-blur-md border border-slate-700/70 text-[10.5px] text-slate-200 shadow-lg">
-                <div className="font-bold text-emerald-300">Lái xe lăn kiểm định Ø1.5m</div>
-                <div className="text-slate-400">Phím <kbd className="px-1 bg-slate-800 rounded text-white">WASD</kbd> / Mũi tên • <kbd className="px-1 bg-slate-800 rounded text-white">Shift</kbd> nhanh</div>
-              </div>
-            </div>
-          ) : (
-            <div />
-          )}
+      {/* --- BOTTOM FLOATING TOOLBAR: TOGGLES & LEGEND --- */}
+      <div className="absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 pointer-events-none z-20">
+        <div className="flex items-center gap-2 bg-slate-900/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-700/60 pointer-events-auto shadow-lg text-xs text-white">
+          <label className="min-h-11 sm:min-h-[auto] flex items-center gap-1.5 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={showHazardOverlay}
+              onChange={() =>
+                useSimulationStore.getState().toggleHazardOverlay()
+              }
+              className="rounded text-rose-500 focus:ring-rose-400 h-3.5 w-3.5"
+            />
+            <span className="text-xs font-medium text-rose-300">
+              Cảnh báo nguy cơ
+            </span>
+          </label>
 
           {/* Provenance labels (B08): room model, dimensions, simulated 3D lighting vs actual physical lux */}
           <div className="flex flex-col items-end gap-1 ml-auto max-w-full sm:max-w-md pointer-events-none">
@@ -1471,53 +1420,50 @@ export const RoomCanvas: React.FC = () => {
           </div>
         </div>
 
-        {/* Row 2: Toggles & Legend */}
-        <div className="flex flex-wrap items-center justify-between gap-2 pointer-events-none">
-          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 bg-slate-900/85 backdrop-blur-md px-3 py-1.5 rounded-xl border border-slate-700/60 pointer-events-auto shadow-lg text-xs text-white max-w-full">
-            <label className="min-h-11 sm:min-h-0 flex items-center gap-1.5 cursor-pointer whitespace-nowrap shrink-0">
-              <input
-                type="checkbox"
-                checked={showHazardOverlay}
-                onChange={() =>
-                  useSimulationStore.getState().toggleHazardOverlay()
-                }
-                className="rounded text-rose-500 focus:ring-rose-400 h-3.5 w-3.5"
-              />
-              <span className="text-xs font-medium text-rose-300">
-                Cảnh báo nguy cơ
-              </span>
-            </label>
+          <label
+            className="min-h-11 sm:min-h-[auto] flex items-center gap-1.5 cursor-pointer"
+            title="Gom cụm các cảnh báo nằm gần nhau (<0.95m) để chống đè lấn nhãn"
+          >
+            <input
+              type="checkbox"
+              checked={clusterMarkers}
+              onChange={(e) => setClusterMarkers(e.target.checked)}
+              className="rounded text-teal-500 focus:ring-teal-400 h-3.5 w-3.5"
+            />
+            <span className="text-xs font-medium text-teal-300">
+              Gom cụm chống đè
+            </span>
+          </label>
 
             <span className="text-slate-600 hidden sm:inline" aria-hidden="true">|</span>
 
-            <label
-              className="min-h-11 sm:min-h-0 flex items-center gap-1.5 cursor-pointer whitespace-nowrap shrink-0"
-              title="Gom cụm các cảnh báo nằm gần nhau (<0.95m) để chống đè lấn nhãn"
-            >
-              <input
-                type="checkbox"
-                checked={clusterMarkers}
-                onChange={(e) => setClusterMarkers(e.target.checked)}
-                className="rounded text-teal-500 focus:ring-teal-400 h-3.5 w-3.5"
-              />
-              <span className="text-xs font-medium text-teal-300">
-                Gom cụm chống đè
-              </span>
-            </label>
+          <label className="min-h-11 sm:min-h-[auto] flex items-center gap-1.5 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={showAllLabels}
+              onChange={(e) => setShowAllLabels(e.target.checked)}
+              className="rounded text-sky-500 focus:ring-sky-400 h-3.5 w-3.5"
+            />
+            <span className="text-xs font-medium text-slate-300">
+              Tên đồ vật
+            </span>
+          </label>
 
             <span className="text-slate-600 hidden sm:inline" aria-hidden="true">|</span>
 
-            <label className="min-h-11 sm:min-h-0 flex items-center gap-1.5 cursor-pointer whitespace-nowrap shrink-0">
-              <input
-                type="checkbox"
-                checked={showAllLabels}
-                onChange={(e) => setShowAllLabels(e.target.checked)}
-                className="rounded text-sky-500 focus:ring-sky-400 h-3.5 w-3.5"
-              />
-              <span className="text-xs font-medium text-slate-300">
-                Tên đồ vật
-              </span>
-            </label>
+          <label className="min-h-11 sm:min-h-[auto] flex items-center gap-1.5 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={showWalkingZones}
+              onChange={() =>
+                useSimulationStore.getState().toggleWalkingZones()
+              }
+              className="rounded text-emerald-500 focus:ring-emerald-400 h-3.5 w-3.5"
+            />
+            <span className="text-xs font-medium text-emerald-300">
+              Hành lang
+            </span>
+          </label>
 
             <span className="text-slate-600 hidden sm:inline" aria-hidden="true">|</span>
 
